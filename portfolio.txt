@@ -1,0 +1,2 @@
+Portfolio: {'GOOG': 2800}
+Total Value: $7840000
